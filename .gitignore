@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Large files — never push these
+vectorstore/
+models/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+.DS_Store
+Thumbs.dbdata/
