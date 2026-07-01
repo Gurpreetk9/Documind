@@ -9,7 +9,7 @@ from src.loader import load_and_chunk
 from src.embedder import create_vectorstore, load_vectorstore
 from src.rag import build_rag_chain, ask_question
 
-# ── Page config ──────────────────────────────────────────────────
+# ── Page config ───────────────────────────────
 st.set_page_config(
     page_title="DocuMind",
     page_icon="🧠",
